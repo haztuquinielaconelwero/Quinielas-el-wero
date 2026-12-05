@@ -944,6 +944,7 @@ NOMBRE_A_ESPN = {
     # ── Premier League ───────────────────────────────────
     "Arsenal":     ("359", "premier"),
     "Aston Villa": ("362", "premier"),
+    "Brentford":   ("337", "premier"),
     "Brighton":    ("331", "premier"),
     "Chelsea":     ("363", "premier"),
     "Crystal":     ("384", "premier"),

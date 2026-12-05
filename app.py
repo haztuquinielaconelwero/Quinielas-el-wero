@@ -1367,7 +1367,7 @@ def _auto_sync_loop():
                     logger.warning("auto_sync: liga_key=%s sin slug configurado en LIGAS_ESPN", liga_key)
                     continue
 
-                url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={fecha}"
+                url = f"https://site.web.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={fecha}"
 
                 try:
                     resp = requests.get(url, timeout=10)

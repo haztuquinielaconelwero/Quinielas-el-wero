@@ -634,7 +634,7 @@ PARTIDOS = [
     },
     {
         "id": 4,
-        "local": "Atletico", "localLogo": "/logos/atletico-madrid.png",
+        "local": "Atletico", "localLogo": "/logos/a-madrid.png",
         "visitante": "Valencia", "visitanteLogo": "/logos/valencia.png",
         "horario": "Domingo 13 de diciembre 7:00 am",
         "televisora": "HBO Max / FOX One",
@@ -652,8 +652,8 @@ PARTIDOS = [
     },
     {
         "id": 6,
-        "local": "Crystal Palace", "localLogo": "/logos/crystal-palace.png",
-        "visitante": "Man United", "visitanteLogo": "/logos/man-united.png",
+        "local": "Crystal Palace", "localLogo": "/logos/crystal.png",
+        "visitante": "Man United", "visitanteLogo": "/logos/man-utd.png",
         "horario": "Domingo 13 de diciembre 1:00 pm",
         "televisora": "HBO Max / FOX One",
         "televisionLogo": "/logos/fox-sports.png",
